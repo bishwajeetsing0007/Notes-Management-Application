@@ -1,0 +1,27 @@
+*.class
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Java compiled files
+*.class
+
+# Java build folders
+bin/
+target/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+*.swp
